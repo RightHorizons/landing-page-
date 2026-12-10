@@ -1,143 +1,143 @@
 Category,Segment,Ticker,Name,AMC,CMP_Baseline,1W (%),1M (%),3M (%),6M (%),1Y (%),52W High,52W Low,30D_Volume_Baseline
-US Equity – Broad Market,S&P 500,SPY,SPDR S&P 500 ETF Trust,SPDR,724.36,-1.99,-1.49,-5.72,-4.15,7.1,779.09,628.78,56726407.0
-US Equity – Broad Market,S&P 500 Low Cost,VOO,Vanguard S&P 500 ETF,Vanguard,665.88,-1.98,-1.5,-5.71,-4.11,7.15,716.2,577.76,10209073.0
-US Equity – Broad Market,Nasdaq 100,QQQ,Invesco QQQ Trust,Invesco,649.73,-3.03,-0.97,-9.54,-12.74,4.57,759.66,557.09,55778693.0
-US Equity – Broad Market,Total US Market,VTI,Vanguard Total Stock Market ETF,Vanguard,357.76,-1.83,-1.15,-5.55,-3.92,7.51,383.33,310.0,4355190.0
-US Equity – Broad Market,Dow Jones 30,DIA,SPDR Dow Jones Industrial Average,SPDR,507.52,-0.32,-0.81,-4.63,-0.53,7.68,540.39,447.59,3593060.0
-US Equity – Broad Market,Russell 2000,IWM,iShares Russell 2000 ETF,iShares,270.49,-1.83,-1.16,-8.38,-6.8,8.92,304.3,238.42,25346420.0
-US Equity – Broad Market,S&P 400 Mid Cap,IJH,iShares Core S&P Mid-Cap ETF,iShares,72.6,-0.93,0.68,-3.99,-2.95,11.07,78.43,65.23,8509863.0
-US Equity – Broad Market,Equal Weight S&P 500,RSP,Invesco S&P 500 Equal Weight ETF,Invesco,217.78,-0.37,0.8,-0.18,4.48,15.93,223.33,186.64,11047760.0
-US Equity – Sector,Technology,XLK,Technology Select Sector SPDR,SPDR,159.55,-3.62,-3.15,-14.71,-19.31,8.63,202.0,127.2,15082833.0
-US Equity – Sector,Financials,XLF,Financial Select Sector SPDR,SPDR,56.37,-0.83,-1.38,-2.63,10.31,7.07,59.2,47.48,38542187.0
-US Equity – Sector,Healthcare,XLV,Health Care Select Sector SPDR,SPDR,185.1,2.38,0.16,8.37,27.48,24.28,189.66,141.67,12699203.0
-US Equity – Sector,Energy,XLE,Energy Select Sector SPDR,SPDR,62.66,-0.68,1.69,-1.6,9.54,41.89,70.02,42.6,32920057.0
-US Equity – Sector,Industrials,XLI,Industrial Select Sector SPDR,SPDR,166.77,-1.91,2.52,-4.59,-3.77,9.25,186.01,151.53,9029287.0
-US Equity – Sector,Consumer Disc,XLY,Consumer Discretionary SPDR,SPDR,117.19,-3.48,-0.33,2.21,0.08,0.14,123.75,105.22,9189157.0
-US Equity – Sector,Consumer Staples,XLP,Consumer Staples SPDR,SPDR,91.98,1.61,2.11,9.46,13.93,21.46,92.68,75.17,20040133.0
-US Equity – Sector,Materials,XLB,Materials Select Sector SPDR,SPDR,51.13,-1.1,-1.58,-2.05,0.07,19.72,53.9,42.62,12607663.0
-US Equity – Sector,Utilities,XLU,Utilities Select Sector SPDR,SPDR,43.72,-0.39,1.37,2.23,0.96,5.26,46.75,39.25,23927790.0
-US Equity – Sector,Real Estate,XLRE,Real Estate Select Sector SPDR,SPDR,44.07,1.17,0.16,1.16,3.08,11.99,45.63,38.96,7623363.0
-US Equity – Sector,Comm Services,XLC,Communication Services SPDR,SPDR,111.77,0.79,6.66,0.1,-1.0,-2.67,119.0,99.9,7468593.0
-US Equity – Market Cap,Mega Cap,MGC,Vanguard Mega Cap ETF,Vanguard,264.0,-2.21,-1.96,-6.44,-5.17,5.89,288.18,228.24,119773.0
-US Equity – Market Cap,Large Cap,IVV,iShares Core S&P 500 ETF,iShares,727.56,-1.99,-1.51,-5.72,-4.12,7.15,782.54,631.4,6832343.0
-US Equity – Market Cap,Mid Cap,VO,Vanguard Mid-Cap ETF,Vanguard,80.84,-0.6,1.84,-1.39,1.85,12.42,84.15,69.76,3126677.0
-US Equity – Market Cap,Micro Cap,IWC,iShares Micro-Cap ETF,iShares,165.68,-3.31,-3.67,-15.54,-12.96,3.21,200.42,152.53,161743.0
-US Equity – Style,Large Cap Growth,IVW,iShares S&P 500 Growth ETF,iShares,124.68,-3.65,-3.82,-11.21,-11.65,0.86,146.12,108.51,2203587.0
-US Equity – Style,Large Cap Value,IVE,iShares S&P 500 Value ETF,iShares,237.95,-0.28,1.03,0.89,5.26,14.45,243.3,205.93,1286000.0
-US Equity – Style,Mid Cap Growth,IJK,iShares S&P Mid-Cap 400 Growth,iShares,108.1,-0.06,2.1,-4.55,-5.73,11.89,118.9,95.93,342910.0
-US Equity – Style,Mid Cap Value,IJJ,iShares S&P Mid-Cap 400 Value,iShares,142.39,-1.76,-0.68,-3.47,0.05,9.95,151.06,127.12,197800.0
-US Equity – Style,Small Cap Growth,IJT,iShares S&P Small-Cap 600 Growth,iShares,162.49,-0.76,0.73,-4.38,-0.28,14.61,178.68,139.29,164080.0
-US Equity – Style,Small Cap Value,IJS,iShares S&P Small-Cap 600 Value,iShares,127.33,-2.08,-2.29,-7.03,-2.96,13.5,140.09,112.19,399993.0
-Factor / Smart Beta,Quality,QUAL,iShares MSCI USA Quality Factor ETF,iShares,54.09,-1.48,-1.35,-2.59,0.66,9.97,56.93,46.44,5540483.0
-Factor / Smart Beta,Momentum,MTUM,iShares MSCI USA Momentum Factor ETF,iShares,65.92,-0.57,3.39,-13.33,-18.87,4.77,86.13,57.51,4215413.0
-Factor / Smart Beta,Value,VLUE,iShares MSCI USA Value Factor ETF,iShares,180.7,-2.3,-0.82,-11.65,-10.55,36.07,204.54,132.36,578240.0
-Factor / Smart Beta,Min Volatility,USMV,iShares MSCI USA Min Vol Factor ETF,iShares,103.14,0.83,1.89,2.66,7.09,11.47,104.5,90.54,2453450.0
-Factor / Smart Beta,Low Volatility,SPLV,Invesco S&P 500 Low Volatility ETF,Invesco,77.39,-0.04,0.88,4.16,9.28,12.03,78.39,68.79,2532637.0
-Factor / Smart Beta,High Dividend,HDV,iShares Core High Dividend ETF,iShares,30.69,1.12,1.34,5.18,15.47,31.27,31.0,23.36,5919740.0
-Factor / Smart Beta,Dividend Growth,VIG,Vanguard Dividend Appreciation ETF,Vanguard,244.98,-0.16,0.67,1.62,4.68,12.69,252.7,208.98,1266883.0
-Factor / Smart Beta,Large Cap Multifactor,LRGF,iShares US Equity Factor ETF,iShares,73.96,-1.61,-1.35,-5.91,-3.54,7.29,79.68,63.8,237610.0
-Factor / Smart Beta,Buyback,PKW,Invesco Buyback Achievers ETF,Invesco,144.84,-1.14,-1.62,-5.52,5.4,9.71,154.34,127.99,20723.0
-Factor / Smart Beta,Profitability,VPU,Vanguard Utilities ETF,Vanguard,188.54,-0.43,1.08,1.9,0.2,4.42,201.72,170.29,252487.0
-Commodities,Gold (Large),GLD,SPDR Gold Shares,SPDR,344.61,4.23,-7.49,-15.28,-16.35,-10.59,495.9,322.87,10474550.0
-Commodities,Gold (Low Cost),IAU,iShares Gold Trust,iShares,70.69,4.26,-7.45,-15.23,-16.26,-10.46,101.57,66.23,6856123.0
-Commodities,Silver,SLV,iShares Silver Trust,iShares,40.72,4.36,-13.12,-31.93,-40.11,-22.75,105.6,36.84,23480633.0
-Commodities,Broad Commodities,PDBC,Invesco Optimum Yield Diversified Commodity,Invesco,13.21,-25.91,-29.62,-30.51,-26.53,0.02,20.34,12.94,7937730.0
-Commodities,Crude Oil,USO,United States Oil Fund LP,USCF,137.17,-4.44,-7.57,-3.37,-0.07,94.59,169.53,66.17,4065150.0
-Commodities,Energy Commodities,DBE,Invesco DB Energy Fund,Invesco,33.85,-3.75,-7.51,-2.14,7.97,86.3,41.02,17.02,57130.0
-Commodities,Natural Gas,UNG,United States Natural Gas Fund LP,USCF,10.1,2.43,8.02,-4.36,-11.94,-32.98,16.9,9.0,20802487.0
-Commodities,Copper,CPER,United States Copper Index Fund,USCF,33.14,-0.03,-12.03,-17.05,-18.37,-0.3,41.43,32.35,448497.0
-Commodities,Wheat,WEAT,Teucrium Wheat Fund,Teucrium,21.08,-2.0,-2.99,-20.42,-8.94,1.93,28.0,19.88,357170.0
-Commodities,Gold Miners,GDX,VanEck Gold Miners ETF,VanEck,81.49,4.29,-6.97,-17.9,-7.45,3.69,115.84,68.4,26912613.0
-Alternatives,Global REIT,REET,iShares Global REIT ETF,iShares,26.81,0.6,-0.52,-1.31,1.34,10.96,28.64,24.08,2984037.0
-Alternatives,Managed Futures,DBMF,iMGP DBi Managed Futures Strategy ETF,iMGP,31.74,-1.31,0.83,1.41,2.02,16.92,33.31,27.15,2046860.0
-Alternatives,Merger Arb,MNA,IQ Merger Arbitrage ETF,IQ,36.78,-0.08,0.08,0.27,1.29,2.94,37.01,35.73,39343.0
-Alternatives,Market Neutral,BTAL,AGF US Market Neutral Anti-Beta Fund,AGF,13.68,4.27,3.25,13.34,19.16,-2.88,14.64,10.92,2275597.0
-Alternatives,VIX Short Term,UVXY,ProShares Ultra VIX Short-Term Futures ETF,ProShares,20.01,8.63,-13.3,14.15,-31.36,-56.21,61.65,15.94,13729650.0
-Alternatives,S&P 500 Inverse,SH,ProShares Short S&P500,ProShares,34.25,2.12,1.51,6.86,6.52,-2.36,38.31,31.61,11443600.0
-Alternatives,Balanced Allocation,AOM,iShares Core Moderate Allocation ETF,iShares,48.08,-0.25,-0.7,-2.96,-2.49,3.51,49.77,45.68,700060.0
-Alternatives,Global Infrastructure,IGF,iShares Global Infrastructure ETF,iShares,66.72,0.45,2.46,2.52,1.47,11.46,68.41,59.72,891357.0
-Thematic – Technology,Semiconductors,SOXX,iShares Semiconductor ETF,iShares,130.95,-9.6,-4.09,-24.38,-34.99,26.01,218.19,94.91,44157087.0
-Thematic – Technology,Robotics & AI,BOTZ,Global X Robotics & AI ETF,Global X,30.18,-3.45,-2.8,-16.05,-25.7,-17.79,41.61,27.34,1126883.0
-Thematic – Technology,Cloud Computing,SKYY,First Trust Cloud Computing ETF,First Trust,156.76,4.28,7.04,-2.97,2.4,17.25,174.89,104.16,280200.0
-Thematic – Technology,Cybersecurity,CIBR,First Trust Nasdaq Cybersecurity ETF,First Trust,112.54,11.08,23.62,18.98,19.42,50.44,112.54,60.69,2766453.0
-Thematic – Technology,Fintech,FINX,Global X FinTech ETF,Global X,22.15,-3.36,-8.47,-19.3,-14.19,-26.08,30.54,20.98,44477.0
-Thematic – Technology,IoT,SNSR,Global X Internet of Things ETF,Global X,47.44,1.94,7.92,-0.21,-11.67,24.64,53.71,35.58,28960.0
-Thematic – Technology,Blockchain,BLOK,Amplify Transformational Data Sharing ETF,Amplify,43.65,-7.85,-11.32,-33.08,-35.62,-29.59,68.64,42.02,239500.0
-Thematic – Technology,eSports & Gaming,ESPO,VanEck Video Gaming and eSports ETF,VanEck,104.02,0.63,1.71,6.27,13.27,-3.7,108.01,85.25,26370.0
-Thematic – Technology,E-Commerce,IBUY,Amplify Online Retail ETF,Amplify,67.57,-1.18,-5.53,-5.73,0.03,-8.98,77.13,60.37,16887.0
-Thematic – Technology,Disruptive Tech,ARKK,ARK Innovation ETF,ARK,70.98,-3.83,-5.94,-17.68,-11.18,-13.4,92.78,63.52,6274823.0
-Thematic – Energy & Climate,Clean Energy,ICLN,iShares Global Clean Energy ETF,iShares,14.73,-4.29,-10.46,-17.11,-37.81,-10.87,23.69,13.84,5564977.0
-Thematic – Energy & Climate,Solar,TAN,Invesco Solar ETF,Invesco,37.43,-3.53,-17.88,-22.09,-48.21,-21.35,73.93,33.97,1975863.0
-Thematic – Energy & Climate,EVs & Future Mobility,DRIV,Global X Autonomous & Electric Vehicles ETF,Global X,26.14,-6.05,-8.3,-24.81,-38.43,-12.93,42.45,24.59,34083.0
-Thematic – Energy & Climate,Lithium & Battery,LIT,Global X Lithium & Battery Tech ETF,Global X,54.86,-3.43,-9.93,-26.04,-36.23,-13.42,91.23,51.98,194950.0
-Thematic – Energy & Climate,Uranium,URNM,Sprott Uranium Miners ETF,Sprott,37.55,-1.39,-9.04,-34.2,-42.53,-33.16,83.99,33.61,932690.0
-Thematic – Energy & Climate,Water,PHO,Invesco Water Resources ETF,Invesco,77.72,0.21,3.61,10.26,17.54,9.59,78.72,63.98,82207.0
-Thematic – Healthcare,Biotech,IBB,iShares Biotechnology ETF,iShares,224.46,2.26,5.07,5.92,36.67,32.34,228.32,160.38,2247877.0
-Thematic – Healthcare,Genomics,ARKG,ARK Genomic Revolution ETF,ARK,44.58,0.7,-1.91,-5.43,31.12,43.02,56.77,24.82,4458523.0
+US Equity – Broad Market,S&P 500,SPY,SPDR S&P 500 ETF Trust,SPDR,724.75,-1.91,-3.71,-5.15,-3.42,7.25,779.09,628.78,57322983.0
+US Equity – Broad Market,S&P 500 Low Cost,VOO,Vanguard S&P 500 ETF,Vanguard,666.08,-1.93,-3.73,-5.15,-3.41,7.27,716.2,577.76,10427037.0
+US Equity – Broad Market,Nasdaq 100,QQQ,Invesco QQQ Trust,Invesco,653.69,-1.89,-3.78,-8.91,-11.98,5.07,759.66,557.09,56242340.0
+US Equity – Broad Market,Total US Market,VTI,Vanguard Total Stock Market ETF,Vanguard,357.97,-1.79,-3.49,-4.96,-3.16,7.68,383.33,310.0,4411520.0
+US Equity – Broad Market,Dow Jones 30,DIA,SPDR Dow Jones Industrial Average,SPDR,507.6,-0.98,-2.9,-3.52,0.62,8.09,540.39,447.59,3603093.0
+US Equity – Broad Market,Russell 2000,IWM,iShares Russell 2000 ETF,iShares,272.44,-1.64,-3.56,-7.3,-4.82,9.47,304.3,238.42,25599600.0
+US Equity – Broad Market,S&P 400 Mid Cap,IJH,iShares Core S&P Mid-Cap ETF,iShares,73.0,-0.65,-1.87,-2.83,-2.29,11.75,78.43,65.23,8610017.0
+US Equity – Broad Market,Equal Weight S&P 500,RSP,Invesco S&P 500 Equal Weight ETF,Invesco,218.26,-0.62,-1.22,1.08,5.1,16.41,223.33,186.64,11022463.0
+US Equity – Sector,Technology,XLK,Technology Select Sector SPDR,SPDR,160.87,-1.95,-5.86,-14.27,-17.83,9.24,202.0,127.2,15231143.0
+US Equity – Sector,Financials,XLF,Financial Select Sector SPDR,SPDR,56.2,-1.77,-3.09,-1.57,11.26,7.14,59.2,47.48,39076607.0
+US Equity – Sector,Healthcare,XLV,Health Care Select Sector SPDR,SPDR,183.81,-0.02,-2.4,10.4,25.6,24.62,189.66,141.67,12770590.0
+US Equity – Sector,Energy,XLE,Energy Select Sector SPDR,SPDR,62.82,-1.29,1.42,-2.43,8.41,41.38,70.02,42.6,32653130.0
+US Equity – Sector,Industrials,XLI,Industrial Select Sector SPDR,SPDR,168.58,-1.35,-0.18,-3.09,-2.64,11.25,186.01,151.53,9156393.0
+US Equity – Sector,Consumer Disc,XLY,Consumer Discretionary SPDR,SPDR,116.71,-3.83,-3.55,2.61,0.4,-0.26,123.75,105.22,9249453.0
+US Equity – Sector,Consumer Staples,XLP,Consumer Staples SPDR,SPDR,91.39,-0.31,0.55,9.49,12.74,20.4,92.68,75.17,20137623.0
+US Equity – Sector,Materials,XLB,Materials Select Sector SPDR,SPDR,51.78,0.43,-2.19,0.15,1.13,21.49,53.9,42.62,12636673.0
+US Equity – Sector,Utilities,XLU,Utilities Select Sector SPDR,SPDR,43.72,-1.75,-0.16,1.36,1.4,5.19,46.75,39.25,24072377.0
+US Equity – Sector,Real Estate,XLRE,Real Estate Select Sector SPDR,SPDR,44.2,0.94,-0.99,1.53,3.34,12.99,45.63,38.96,7642653.0
+US Equity – Sector,Comm Services,XLC,Communication Services SPDR,SPDR,111.34,0.7,3.71,0.17,-0.07,-3.15,119.0,99.9,7441790.0
+US Equity – Market Cap,Mega Cap,MGC,Vanguard Mega Cap ETF,Vanguard,263.89,-2.17,-4.25,-6.0,-4.45,5.97,288.18,228.24,120467.0
+US Equity – Market Cap,Large Cap,IVV,iShares Core S&P 500 ETF,iShares,727.78,-1.94,-3.74,-5.11,-3.36,7.27,782.54,631.4,6696657.0
+US Equity – Market Cap,Mid Cap,VO,Vanguard Mid-Cap ETF,Vanguard,81.07,-0.76,-0.59,-0.54,2.61,12.94,84.15,69.76,3145490.0
+US Equity – Market Cap,Micro Cap,IWC,iShares Micro-Cap ETF,iShares,167.94,-2.85,-5.75,-13.75,-9.89,4.42,200.42,152.53,158373.0
+US Equity – Style,Large Cap Growth,IVW,iShares S&P 500 Growth ETF,iShares,124.83,-3.01,-6.19,-10.64,-10.67,1.02,146.12,108.51,2215487.0
+US Equity – Style,Large Cap Value,IVE,iShares S&P 500 Value ETF,iShares,237.84,-0.79,-1.03,1.43,5.58,14.51,243.3,205.93,1299683.0
+US Equity – Style,Mid Cap Growth,IJK,iShares S&P Mid-Cap 400 Growth,iShares,108.97,0.0,-0.69,-3.42,-5.11,12.95,118.9,95.93,341787.0
+US Equity – Style,Mid Cap Value,IJJ,iShares S&P Mid-Cap 400 Value,iShares,142.83,-1.27,-3.03,-2.3,0.72,10.33,151.06,127.12,221643.0
+US Equity – Style,Small Cap Growth,IJT,iShares S&P Small-Cap 600 Growth,iShares,164.0,-0.35,-1.45,-3.05,1.24,15.24,178.68,139.29,187930.0
+US Equity – Style,Small Cap Value,IJS,iShares S&P Small-Cap 600 Value,iShares,127.93,-1.51,-4.47,-5.59,-1.31,13.46,140.09,112.59,423660.0
+Factor / Smart Beta,Quality,QUAL,iShares MSCI USA Quality Factor ETF,iShares,54.11,-1.21,-3.44,-1.76,0.77,10.09,56.93,46.44,5568020.0
+Factor / Smart Beta,Momentum,MTUM,iShares MSCI USA Momentum Factor ETF,iShares,66.42,0.11,-0.67,-13.76,-19.12,5.51,86.13,57.51,4216407.0
+Factor / Smart Beta,Value,VLUE,iShares MSCI USA Value Factor ETF,iShares,184.03,-0.2,-1.67,-9.03,-8.52,38.37,204.54,132.36,589600.0
+Factor / Smart Beta,Min Volatility,USMV,iShares MSCI USA Min Vol Factor ETF,iShares,102.76,-0.17,-0.19,3.18,7.44,11.33,104.5,90.54,2464343.0
+Factor / Smart Beta,Low Volatility,SPLV,Invesco S&P 500 Low Volatility ETF,Invesco,77.06,-1.21,-0.79,3.98,8.72,12.03,78.39,68.79,2613453.0
+Factor / Smart Beta,High Dividend,HDV,iShares Core High Dividend ETF,iShares,30.58,-0.46,0.31,5.56,14.64,30.93,31.0,23.36,5959050.0
+Factor / Smart Beta,Dividend Growth,VIG,Vanguard Dividend Appreciation ETF,Vanguard,244.9,-0.65,-1.75,2.4,4.85,12.91,252.7,208.98,1278440.0
+Factor / Smart Beta,Large Cap Multifactor,LRGF,iShares US Equity Factor ETF,iShares,73.92,-1.73,-3.79,-5.31,-2.9,7.2,79.68,63.8,244667.0
+Factor / Smart Beta,Buyback,PKW,Invesco Buyback Achievers ETF,Invesco,144.28,-1.62,-3.81,-4.09,5.4,9.28,154.34,127.99,21843.0
+Factor / Smart Beta,Profitability,VPU,Vanguard Utilities ETF,Vanguard,188.59,-1.75,-0.41,0.98,0.81,4.44,201.72,170.29,253700.0
+Commodities,Gold (Large),GLD,SPDR Gold Shares,SPDR,352.71,5.16,-7.07,-11.76,-13.52,-8.95,495.9,322.87,10752153.0
+Commodities,Gold (Low Cost),IAU,iShares Gold Trust,iShares,72.31,5.1,-7.03,-11.76,-13.49,-8.86,101.57,66.23,7159350.0
+Commodities,Silver,SLV,iShares Silver Trust,iShares,42.51,5.61,-11.7,-28.4,-35.8,-22.95,105.6,36.84,24106440.0
+Commodities,Broad Commodities,PDBC,Invesco Optimum Yield Diversified Commodity,Invesco,13.31,-1.14,-3.92,-8.05,-1.68,34.76,15.26,9.7,8034700.0
+Commodities,Crude Oil,USO,United States Oil Fund LP,USCF,137.22,-5.66,-3.81,-6.03,-2.58,96.42,169.53,66.17,4006870.0
+Commodities,Energy Commodities,DBE,Invesco DB Energy Fund,Invesco,33.85,-4.73,-3.94,-4.84,5.52,88.19,41.02,17.02,56760.0
+Commodities,Natural Gas,UNG,United States Natural Gas Fund LP,USCF,10.36,4.96,2.78,-0.96,-11.53,-26.52,16.9,9.0,20687627.0
+Commodities,Copper,CPER,United States Copper Index Fund,USCF,33.77,0.36,-12.13,-16.76,-14.33,3.43,41.43,32.35,448237.0
+Commodities,Wheat,WEAT,Teucrium Wheat Fund,Teucrium,20.61,-4.8,-4.8,-23.55,-9.09,-0.19,28.0,19.88,359670.0
+Commodities,Gold Miners,GDX,VanEck Gold Miners ETF,VanEck,84.27,5.89,-7.86,-14.37,-0.86,3.59,115.84,68.4,27559323.0
+Alternatives,Global REIT,REET,iShares Global REIT ETF,iShares,26.81,-0.04,-2.01,-1.17,1.49,11.36,28.64,24.08,2907157.0
+Alternatives,Managed Futures,DBMF,iMGP DBi Managed Futures Strategy ETF,iMGP,31.49,-2.2,0.86,1.51,1.19,15.31,33.31,27.31,2070760.0
+Alternatives,Merger Arb,MNA,IQ Merger Arbitrage ETF,IQ,36.73,-0.3,-0.35,0.03,1.35,2.51,37.01,35.77,39623.0
+Alternatives,Market Neutral,BTAL,AGF US Market Neutral Anti-Beta Fund,AGF,13.43,2.13,3.39,12.29,16.18,-4.19,14.64,10.92,2293420.0
+Alternatives,VIX Short Term,UVXY,ProShares Ultra VIX Short-Term Futures ETF,ProShares,19.29,8.37,4.78,7.59,-33.67,-57.99,61.65,15.94,13797147.0
+Alternatives,S&P 500 Inverse,SH,ProShares Short S&P500,ProShares,34.25,2.09,3.91,6.3,5.78,-2.44,38.31,31.61,11640650.0
+Alternatives,Balanced Allocation,AOM,iShares Core Moderate Allocation ETF,iShares,48.19,-0.08,-1.53,-2.52,-1.81,3.86,49.77,45.68,727597.0
+Alternatives,Global Infrastructure,IGF,iShares Global Infrastructure ETF,iShares,66.61,-0.86,0.11,2.08,1.88,11.55,68.41,59.72,897883.0
+Thematic – Technology,Semiconductors,SOXX,iShares Semiconductor ETF,iShares,135.55,-3.97,-7.64,-22.99,-33.88,30.68,218.19,94.91,44282020.0
+Thematic – Technology,Robotics & AI,BOTZ,Global X Robotics & AI ETF,Global X,30.33,-2.69,-4.86,-14.83,-24.65,-17.36,41.61,27.34,1138177.0
+Thematic – Technology,Cloud Computing,SKYY,First Trust Cloud Computing ETF,First Trust,154.16,2.34,2.29,-3.42,4.35,14.54,174.89,104.16,277383.0
+Thematic – Technology,Cybersecurity,CIBR,First Trust Nasdaq Cybersecurity ETF,First Trust,109.59,7.21,15.75,16.58,19.65,45.66,112.54,60.69,2793720.0
+Thematic – Technology,Fintech,FINX,Global X FinTech ETF,Global X,22.42,-3.09,-8.66,-16.04,-8.87,-25.51,30.54,20.98,44600.0
+Thematic – Technology,IoT,SNSR,Global X Internet of Things ETF,Global X,47.87,3.53,4.0,0.81,-10.47,25.35,53.71,35.58,28467.0
+Thematic – Technology,Blockchain,BLOK,Amplify Transformational Data Sharing ETF,Amplify,45.33,-4.71,-10.86,-30.83,-31.35,-28.08,68.64,42.02,242527.0
+Thematic – Technology,eSports & Gaming,ESPO,VanEck Video Gaming and eSports ETF,VanEck,105.88,2.54,1.17,8.15,17.89,-1.86,107.89,85.25,26470.0
+Thematic – Technology,E-Commerce,IBUY,Amplify Online Retail ETF,Amplify,68.34,0.01,-6.08,-1.6,3.05,-8.85,77.13,60.37,16940.0
+Thematic – Technology,Disruptive Tech,ARKK,ARK Innovation ETF,ARK,72.06,-3.65,-8.76,-16.29,-7.8,-12.69,92.78,63.52,6205877.0
+Thematic – Energy & Climate,Clean Energy,ICLN,iShares Global Clean Energy ETF,iShares,14.75,-3.91,-11.2,-19.44,-35.95,-10.64,23.69,13.84,5421780.0
+Thematic – Energy & Climate,Solar,TAN,Invesco Solar ETF,Invesco,37.76,-2.33,-16.42,-23.14,-46.28,-20.46,73.93,33.97,1924563.0
+Thematic – Energy & Climate,EVs & Future Mobility,DRIV,Global X Autonomous & Electric Vehicles ETF,Global X,26.41,-3.65,-10.31,-23.9,-37.12,-12.05,42.45,24.59,34607.0
+Thematic – Energy & Climate,Lithium & Battery,LIT,Global X Lithium & Battery Tech ETF,Global X,55.24,-2.28,-9.96,-25.14,-34.62,-13.38,91.23,51.98,191757.0
+Thematic – Energy & Climate,Uranium,URNM,Sprott Uranium Miners ETF,Sprott,37.76,-2.33,-13.99,-34.19,-38.56,-33.15,83.99,33.61,925443.0
+Thematic – Energy & Climate,Water,PHO,Invesco Water Resources ETF,Invesco,77.79,-0.55,0.5,11.59,17.3,11.52,78.72,63.98,83107.0
+Thematic – Healthcare,Biotech,IBB,iShares Biotechnology ETF,iShares,225.33,-0.45,2.62,8.69,34.55,35.13,228.32,160.38,2231403.0
+Thematic – Healthcare,Genomics,ARKG,ARK Genomic Revolution ETF,ARK,44.74,-3.2,-7.27,-4.5,31.9,44.98,56.77,24.82,4308117.0
 Thematic – Healthcare,Digital Health,EDOC,Global X Telemedicine & Digital Health ETF,Global X,,,,,,,,,
-Thematic – Other,Defense & Aerospace,ITA,iShares US Aerospace & Defense ETF,iShares,72.5,0.51,5.1,-3.48,-4.57,6.7,84.31,66.17,2311307.0
-Thematic – Other,Agriculture,MOO,VanEck Agribusiness ETF,VanEck,80.09,-0.46,-2.47,-8.81,0.41,13.02,88.85,70.67,179580.0
-Thematic – Other,Luxury,LUXE,Emles Luxury Goods ETF,Emles,10.3,-6.28,1.08,33.42,40.52,6.85,11.95,6.86,300620.0
-Thematic – Other,Cannabis,MSOS,AdvisorShares Pure US Cannabis ETF,AdvisorShares,3.41,-3.12,-19.58,-33.27,-32.48,-5.8,6.69,3.11,5574397.0
-Thematic – Other,Space,ARKX,ARK Space Exploration & Innovation ETF,ARK,27.3,-3.36,-3.94,-15.27,-25.53,-4.71,37.74,24.87,612373.0
-Thematic – Other,3D Printing,PRNT,3D Printing ETF,ARK,22.47,-0.18,-4.39,-10.3,-13.85,0.55,26.44,19.85,7130.0
-Geography – Americas,Canada,EWC,iShares MSCI Canada ETF,iShares,58.73,1.45,-2.02,-5.34,-0.76,12.43,62.64,52.24,2737583.0
-Geography – Americas,Brazil,EWZ,iShares MSCI Brazil ETF,iShares,30.68,-5.92,-4.07,-18.96,-13.44,-2.11,43.54,28.54,42835130.0
-Geography – Americas,Mexico,EWW,iShares MSCI Mexico ETF,iShares,71.99,-1.71,-6.19,-6.06,-7.63,8.47,80.05,66.37,1231687.0
-Geography – Americas,Latin America,ILF,iShares Latin America 40 ETF,iShares,30.19,-4.04,-6.07,-16.3,-12.52,2.0,38.21,28.98,2379757.0
-Geography – Americas,Chile,ECH,iShares MSCI Chile ETF,iShares,34.64,-1.67,-3.1,-15.18,-13.31,-7.66,46.63,33.3,543430.0
+Thematic – Other,Defense & Aerospace,ITA,iShares US Aerospace & Defense ETF,iShares,74.0,1.77,3.25,-0.57,-1.1,9.83,84.31,66.17,2293397.0
+Thematic – Other,Agriculture,MOO,VanEck Agribusiness ETF,VanEck,80.57,-0.46,-4.2,-8.0,0.54,14.01,88.85,70.67,174240.0
+Thematic – Other,Luxury,LUXE,Emles Luxury Goods ETF,Emles,10.38,-3.89,-1.7,41.03,38.77,5.92,11.95,6.86,301093.0
+Thematic – Other,Cannabis,MSOS,AdvisorShares Pure US Cannabis ETF,AdvisorShares,3.45,-6.25,-15.23,-32.49,-27.22,-7.75,6.69,3.11,5499550.0
+Thematic – Other,Space,ARKX,ARK Space Exploration & Innovation ETF,ARK,28.25,-0.04,-5.93,-13.13,-21.18,-1.46,37.74,24.87,604393.0
+Thematic – Other,3D Printing,PRNT,3D Printing ETF,ARK,22.72,-0.49,-6.28,-7.53,-10.07,2.3,26.44,19.85,7277.0
+Geography – Americas,Canada,EWC,iShares MSCI Canada ETF,iShares,58.91,0.31,-3.39,-4.2,0.93,12.52,62.64,52.36,2740680.0
+Geography – Americas,Brazil,EWZ,iShares MSCI Brazil ETF,iShares,31.18,-3.2,-4.39,-19.24,-9.13,-0.49,43.54,28.54,40771020.0
+Geography – Americas,Mexico,EWW,iShares MSCI Mexico ETF,iShares,72.74,-1.99,-6.21,-5.13,-5.47,8.6,80.05,66.47,1254727.0
+Geography – Americas,Latin America,ILF,iShares Latin America 40 ETF,iShares,30.7,-1.85,-6.14,-15.94,-8.55,3.28,38.21,28.98,2322767.0
+Geography – Americas,Chile,ECH,iShares MSCI Chile ETF,iShares,35.41,0.94,-2.93,-13.8,-9.9,-5.85,46.63,33.3,543810.0
 Geography – Americas,Colombia,GXG,Global X MSCI Colombia ETF,Global X,,,,,,,,,
-Geography – Americas,Peru,EPU,iShares MSCI All Peru Capped ETF,iShares,77.0,1.1,-4.24,-16.46,-9.18,18.13,94.97,65.18,61383.0
-Geography – Americas,Argentina,ARGT,Global X MSCI Argentina ETF,Global X,68.66,-2.95,-6.8,-28.78,-29.54,-24.16,102.57,64.56,206497.0
-Geography – Europe,Europe Broad,VGK,Vanguard FTSE Europe ETF,Vanguard,86.77,1.32,-0.62,-5.18,-0.89,9.28,92.96,77.92,2491350.0
-Geography – Europe,UK,EWU,iShares MSCI United Kingdom ETF,iShares,47.82,2.27,1.27,-1.58,3.36,14.77,49.39,41.47,1184570.0
-Geography – Europe,Germany,EWG,iShares MSCI Germany ETF,iShares,40.87,1.11,-1.71,-6.88,-4.32,0.85,44.59,37.33,1259793.0
-Geography – Europe,France,EWQ,iShares MSCI France ETF,iShares,43.15,1.72,0.61,-5.56,-4.12,-0.55,47.9,40.71,398840.0
-Geography – Europe,Switzerland,EWL,iShares MSCI Switzerland ETF,iShares,63.62,0.84,-1.55,0.78,4.83,12.09,66.56,55.33,727047.0
-Geography – Europe,Italy,EWI,iShares MSCI Italy ETF,iShares,56.12,0.48,-0.73,-9.28,-3.8,9.43,63.35,49.72,594447.0
-Geography – Europe,Spain,EWP,iShares MSCI Spain ETF,iShares,57.52,0.47,-0.59,-8.33,1.67,13.27,63.23,50.78,484923.0
-Geography – Europe,Netherlands,EWN,iShares MSCI Netherlands ETF,iShares,61.59,0.83,-2.82,-10.88,-8.85,9.96,71.61,54.79,144900.0
-Geography – Europe,Sweden,EWD,iShares MSCI Sweden ETF,iShares,52.05,1.62,0.5,-2.05,0.95,11.45,54.35,45.71,410463.0
-Geography – Europe,Poland,EPOL,iShares MSCI Poland ETF,iShares,41.27,-1.78,-3.55,-8.53,3.48,28.25,45.76,32.18,715453.0
-Geography – Europe,Turkey,TUR,iShares MSCI Turkey ETF,iShares,28.6,-4.63,-8.45,-27.1,-27.82,-15.02,43.21,28.6,188260.0
-Geography – Europe,Greece,GREK,Global X MSCI Greece ETF,Global X,77.45,-1.29,-2.09,-10.95,4.7,18.96,87.51,60.29,51817.0
-Geography – Europe,Norway,ENOR,iShares MSCI Norway ETF,iShares,35.33,1.2,0.23,-4.38,-0.48,32.98,37.77,26.55,151530.0
-Geography – Europe,Denmark,EDEN,iShares MSCI Denmark ETF,iShares,116.0,-0.06,-1.56,-2.42,7.33,7.2,123.46,97.32,7277.0
-Geography – Asia-Pacific,Asia ex-Japan,AAXJ,iShares MSCI All Country Asia ex Japan ETF,iShares,100.81,-3.49,-1.48,-15.67,-18.05,10.02,124.21,89.04,531913.0
-Geography – Asia-Pacific,SE Asia,ASEA,Global X FTSE Southeast Asia ETF,Global X,18.77,-1.57,-2.44,-14.45,-5.2,7.98,22.0,17.38,15103.0
-Geography – Asia-Pacific,Japan,EWJ,iShares MSCI Japan ETF,iShares,89.65,-1.36,1.57,-8.78,-3.68,12.4,99.32,79.31,5112127.0
-Geography – Asia-Pacific,China,MCHI,iShares MSCI China ETF,iShares,47.26,-0.94,-8.92,-13.93,-16.82,-22.61,63.84,46.02,2999940.0
-Geography – Asia-Pacific,Hong Kong,EWH,iShares MSCI Hong Kong ETF,iShares,22.67,0.76,-2.79,-2.28,-0.58,8.96,24.16,20.68,3912277.0
-Geography – Asia-Pacific,Taiwan,EWT,iShares MSCI Taiwan ETF,iShares,86.04,-8.53,-3.59,-23.3,-19.67,37.25,118.0,60.03,10994707.0
-Geography – Asia-Pacific,South Korea,EWY,iShares MSCI South Korea ETF,iShares,146.53,-1.68,6.95,-22.42,-31.7,57.59,219.2,88.58,17252437.0
-Geography – Asia-Pacific,India,INDA,iShares MSCI India ETF,iShares,53.23,0.49,4.6,6.65,10.83,0.28,54.56,45.42,7214950.0
-Geography – Asia-Pacific,Australia,EWA,iShares MSCI Australia ETF,iShares,28.44,0.64,-2.5,-5.92,-2.14,11.79,30.43,25.23,2743763.0
-Geography – Asia-Pacific,Singapore,EWS,iShares MSCI Singapore ETF,iShares,28.02,-1.62,-5.88,-18.95,-4.85,6.36,34.57,26.24,1772573.0
-Geography – Asia-Pacific,Indonesia,EIDO,iShares MSCI Indonesia ETF,iShares,10.68,-3.0,6.06,-18.22,-15.12,-41.78,18.86,9.61,2166570.0
-Geography – Asia-Pacific,Malaysia,EWM,iShares MSCI Malaysia ETF,iShares,25.29,-4.46,-6.3,-10.16,-10.09,-0.36,29.8,25.19,250953.0
-Geography – Asia-Pacific,Thailand,THD,iShares MSCI Thailand ETF,iShares,66.34,-0.21,0.06,-9.61,-9.04,15.66,75.06,57.28,131493.0
-Geography – Asia-Pacific,Philippines,EPHE,iShares MSCI Philippines ETF,iShares,21.58,-0.6,-5.76,-11.01,-10.49,-9.77,27.83,20.53,157687.0
-Geography – Asia-Pacific,Vietnam,VNM,VanEck Vietnam ETF,VanEck,15.86,-3.23,-7.41,-12.67,-12.52,-15.1,19.8,15.74,563167.0
+Geography – Americas,Peru,EPU,iShares MSCI All Peru Capped ETF,iShares,78.94,2.8,-4.86,-15.39,-4.43,19.4,94.97,66.11,59793.0
+Geography – Americas,Argentina,ARGT,Global X MSCI Argentina ETF,Global X,69.22,-1.48,-8.09,-27.87,-26.68,-23.08,102.57,64.56,208633.0
+Geography – Europe,Europe Broad,VGK,Vanguard FTSE Europe ETF,Vanguard,86.93,0.47,-3.4,-4.43,0.49,9.77,92.96,77.92,2544633.0
+Geography – Europe,UK,EWU,iShares MSCI United Kingdom ETF,iShares,48.04,1.16,-0.58,-0.64,4.97,15.83,49.39,41.47,1442503.0
+Geography – Europe,Germany,EWG,iShares MSCI Germany ETF,iShares,41.02,1.18,-4.58,-5.85,-2.17,0.75,44.59,37.33,1273753.0
+Geography – Europe,France,EWQ,iShares MSCI France ETF,iShares,43.37,0.67,-1.63,-4.93,-2.47,0.95,47.9,40.71,399423.0
+Geography – Europe,Switzerland,EWL,iShares MSCI Switzerland ETF,iShares,63.35,-0.92,-3.62,2.84,5.86,11.75,66.56,55.33,745500.0
+Geography – Europe,Italy,EWI,iShares MSCI Italy ETF,iShares,56.68,0.57,-4.34,-7.73,-1.22,10.44,63.35,49.72,603157.0
+Geography – Europe,Spain,EWP,iShares MSCI Spain ETF,iShares,57.53,-0.43,-4.45,-7.54,2.78,13.18,63.23,50.82,500053.0
+Geography – Europe,Netherlands,EWN,iShares MSCI Netherlands ETF,iShares,61.41,0.41,-6.57,-11.37,-7.93,9.96,71.61,54.79,146617.0
+Geography – Europe,Sweden,EWD,iShares MSCI Sweden ETF,iShares,52.0,1.23,-2.88,-1.91,3.08,11.0,54.35,45.71,417640.0
+Geography – Europe,Poland,EPOL,iShares MSCI Poland ETF,iShares,41.25,-2.16,-5.8,-9.86,3.97,25.42,45.76,32.89,723923.0
+Geography – Europe,Turkey,TUR,iShares MSCI Turkey ETF,iShares,29.1,-2.28,-9.77,-28.09,-24.8,-14.14,43.21,28.6,192527.0
+Geography – Europe,Greece,GREK,Global X MSCI Greece ETF,Global X,77.96,-1.89,-5.01,-10.29,7.09,21.87,87.51,60.29,50857.0
+Geography – Europe,Norway,ENOR,iShares MSCI Norway ETF,iShares,35.44,0.74,-2.1,-5.04,0.4,33.49,37.77,26.55,146870.0
+Geography – Europe,Denmark,EDEN,iShares MSCI Denmark ETF,iShares,116.59,-0.5,-3.55,-1.22,9.01,8.27,123.46,97.32,7280.0
+Geography – Asia-Pacific,Asia ex-Japan,AAXJ,iShares MSCI All Country Asia ex Japan ETF,iShares,101.83,-1.72,-3.33,-14.79,-16.34,11.49,124.21,89.04,520710.0
+Geography – Asia-Pacific,SE Asia,ASEA,Global X FTSE Southeast Asia ETF,Global X,18.78,-1.62,-4.23,-14.64,-4.49,7.8,22.0,17.42,15570.0
+Geography – Asia-Pacific,Japan,EWJ,iShares MSCI Japan ETF,iShares,90.12,-1.21,-1.49,-8.0,-3.55,12.83,99.32,79.31,5105593.0
+Geography – Asia-Pacific,China,MCHI,iShares MSCI China ETF,iShares,47.19,-1.03,-8.4,-12.53,-15.14,-21.62,63.84,46.02,3014473.0
+Geography – Asia-Pacific,Hong Kong,EWH,iShares MSCI Hong Kong ETF,iShares,22.74,0.31,-2.74,-0.83,1.3,9.96,24.16,20.68,3989827.0
+Geography – Asia-Pacific,Taiwan,EWT,iShares MSCI Taiwan ETF,iShares,87.87,-3.67,-8.13,-21.22,-17.8,39.85,118.0,60.03,11099287.0
+Geography – Asia-Pacific,South Korea,EWY,iShares MSCI South Korea ETF,iShares,150.86,1.73,6.16,-20.56,-29.16,61.4,219.2,88.58,17181327.0
+Geography – Asia-Pacific,India,INDA,iShares MSCI India ETF,iShares,53.09,0.55,3.27,8.15,12.1,-0.34,54.56,45.42,7288453.0
+Geography – Asia-Pacific,Australia,EWA,iShares MSCI Australia ETF,iShares,28.45,-1.04,-4.11,-5.17,-1.0,11.36,30.43,25.23,2784707.0
+Geography – Asia-Pacific,Singapore,EWS,iShares MSCI Singapore ETF,iShares,28.2,-0.84,-7.27,-17.71,-3.57,7.01,34.57,26.24,1804987.0
+Geography – Asia-Pacific,Indonesia,EIDO,iShares MSCI Indonesia ETF,iShares,10.53,-3.75,2.13,-20.35,-11.92,-42.01,18.86,9.61,2124763.0
+Geography – Asia-Pacific,Malaysia,EWM,iShares MSCI Malaysia ETF,iShares,25.12,-4.49,-7.78,-10.64,-8.52,-1.21,29.8,25.12,253493.0
+Geography – Asia-Pacific,Thailand,THD,iShares MSCI Thailand ETF,iShares,66.0,0.33,-2.6,-12.07,-8.82,13.99,75.06,57.28,132737.0
+Geography – Asia-Pacific,Philippines,EPHE,iShares MSCI Philippines ETF,iShares,21.78,1.35,-4.72,-10.59,-9.88,-9.26,27.83,20.53,157397.0
+Geography – Asia-Pacific,Vietnam,VNM,VanEck Vietnam ETF,VanEck,16.18,0.43,-5.49,-9.66,-10.21,-13.06,19.8,15.74,564930.0
 Geography – Asia-Pacific,Pakistan,PAK,Global X MSCI Pakistan ETF,Global X,,,,,,,,,
-Geography – Asia-Pacific,New Zealand,ENZL,iShares MSCI New Zealand ETF,iShares,44.15,-0.14,-2.21,-8.06,-2.57,-1.93,49.01,41.4,9120.0
-Geography – Middle East & Africa,Israel,EIS,iShares MSCI Israel ETF,iShares,113.68,0.63,1.97,-10.0,-13.74,5.93,136.87,101.51,76723.0
-Geography – Middle East & Africa,Saudi Arabia,KSA,iShares MSCI Saudi Arabia ETF,iShares,35.52,-0.03,1.4,-7.76,-6.84,-1.86,40.02,33.69,805317.0
-Geography – Middle East & Africa,UAE,UAE,iShares MSCI UAE ETF,iShares,22.94,0.92,15.51,17.82,26.02,25.65,22.99,16.86,255553.0
-Geography – Middle East & Africa,Qatar,QAT,iShares MSCI Qatar ETF,iShares,18.45,1.42,4.81,7.06,1.47,1.91,19.45,15.18,28063.0
-Geography – Middle East & Africa,Kuwait,KWT,iShares MSCI Kuwait ETF,iShares,36.31,0.16,0.86,-3.56,-2.4,-4.15,39.37,34.32,5027.0
+Geography – Asia-Pacific,New Zealand,ENZL,iShares MSCI New Zealand ETF,iShares,44.9,1.47,-2.43,-4.2,0.73,-0.09,49.01,41.4,8800.0
+Geography – Middle East & Africa,Israel,EIS,iShares MSCI Israel ETF,iShares,112.34,0.56,-1.7,-10.36,-13.09,4.48,136.87,101.51,70803.0
+Geography – Middle East & Africa,Saudi Arabia,KSA,iShares MSCI Saudi Arabia ETF,iShares,35.36,-0.98,-0.28,-8.01,-6.07,-2.93,40.02,33.69,765090.0
+Geography – Middle East & Africa,UAE,UAE,iShares MSCI UAE ETF,iShares,23.07,0.83,13.7,17.46,28.51,24.41,23.07,16.86,255170.0
+Geography – Middle East & Africa,Qatar,QAT,iShares MSCI Qatar ETF,iShares,18.63,2.47,3.9,7.12,2.86,2.46,19.45,15.18,27353.0
+Geography – Middle East & Africa,Kuwait,KWT,iShares MSCI Kuwait ETF,iShares,36.25,0.9,-0.46,-3.92,-1.99,-5.25,39.37,34.32,4543.0
 Geography – Middle East & Africa,Egypt,EGPT,VanEck Egypt Index ETF,VanEck,,,,,,,,,
-Geography – Middle East & Africa,South Africa,EZA,iShares MSCI South Africa ETF,iShares,61.75,2.24,-7.92,-13.81,-7.95,0.25,79.85,56.26,187337.0
+Geography – Middle East & Africa,South Africa,EZA,iShares MSCI South Africa ETF,iShares,62.85,2.83,-9.16,-11.85,-4.2,1.24,79.85,56.26,191020.0
 Geography – Middle East & Africa,Nigeria,NGE,Global X MSCI Nigeria ETF,Global X,,,,,,,,,
-Geography – Global / Multi-Region,Global All Country,VT,Vanguard Total World Stock ETF,Vanguard,150.14,-1.39,-1.05,-6.93,-5.2,8.15,161.97,133.36,3212770.0
-Geography – Global / Multi-Region,World Index,URTH,iShares MSCI World ETF,iShares,197.58,-1.22,-1.05,-5.83,-3.53,7.85,211.51,173.78,1708250.0
-Geography – Global / Multi-Region,Developed ex-US,EFA,iShares MSCI EAFE ETF,iShares,101.55,0.54,-0.33,-6.28,-1.77,9.96,108.81,92.13,16425080.0
-Geography – Global / Multi-Region,All World ex-US,VEU,Vanguard FTSE All-World ex-US ETF,Vanguard,78.58,-0.62,-0.85,-8.85,-6.9,10.05,86.21,71.13,3589263.0
+Geography – Global / Multi-Region,Global All Country,VT,Vanguard Total World Stock ETF,Vanguard,150.5,-1.28,-3.33,-6.23,-4.13,8.54,161.97,133.36,3267967.0
+Geography – Global / Multi-Region,World Index,URTH,iShares MSCI World ETF,iShares,197.67,-1.44,-3.49,-5.25,-2.76,7.92,211.51,173.78,1709960.0
+Geography – Global / Multi-Region,Developed ex-US,EFA,iShares MSCI EAFE ETF,iShares,101.8,-0.06,-3.01,-5.53,-0.68,10.38,108.81,92.13,16611797.0
+Geography – Global / Multi-Region,All World ex-US,VEU,Vanguard FTSE All-World ex-US ETF,Vanguard,78.98,-0.48,-3.06,-8.01,-5.51,10.76,86.21,71.13,3653087.0
 Geography – Global / Multi-Region,Japan Hedged,DXJH,WisdomTree Japan Hedged Quality Dividend,WisdomTree,,,,,,,,,
-Geography – Global / Multi-Region,Small Cap World,VSS,Vanguard FTSE All-World ex-US Small-Cap ETF,Vanguard,144.42,-0.12,-0.5,-10.32,-9.23,3.91,161.49,135.14,415960.0
-Geography – Emerging Markets,EM Broad,VWO,Vanguard FTSE Emerging Markets ETF,Vanguard,53.86,-2.87,-2.59,-12.17,-11.71,1.64,61.32,50.62,12931157.0
-Geography – Emerging Markets,EM ex-China,EMXC,iShares MSCI Emerging Markets ex China ETF,iShares,85.73,-3.87,0.54,-15.22,-17.11,22.29,106.49,68.6,3632270.0
-Geography – Emerging Markets,EM Small Cap,EWX,SPDR S&P Emerging Markets Small Cap ETF,SPDR,63.32,-1.6,-2.61,-14.51,-15.71,-0.8,76.46,59.85,32583.0
+Geography – Global / Multi-Region,Small Cap World,VSS,Vanguard FTSE All-World ex-US Small-Cap ETF,Vanguard,145.67,0.66,-2.63,-9.01,-7.41,4.99,161.49,135.14,451520.0
+Geography – Emerging Markets,EM Broad,VWO,Vanguard FTSE Emerging Markets ETF,Vanguard,54.16,-1.6,-4.33,-11.38,-9.95,2.38,61.32,50.62,13312600.0
+Geography – Emerging Markets,EM ex-China,EMXC,iShares MSCI Emerging Markets ex China ETF,iShares,86.99,-1.61,-1.79,-14.59,-15.04,23.63,106.49,68.6,3505593.0
+Geography – Emerging Markets,EM Small Cap,EWX,SPDR S&P Emerging Markets Small Cap ETF,SPDR,63.53,-0.8,-4.49,-13.58,-14.33,-0.89,76.46,59.85,32803.0
 Geography – Emerging Markets,EM Min Vol,EVAL,iShares MSCI EM Min Volatility Factor ETF,iShares,,,,,,,,,
 Geography – Frontier Markets,Frontier Markets,FM,iShares MSCI Frontier and Select EM ETF,iShares,,,,,,,,,
-Geography – Frontier Markets,Africa,AFK,VanEck Africa Index ETF,VanEck,24.84,2.18,-6.97,-16.59,-10.26,-0.01,30.56,23.24,26797.0
+Geography – Frontier Markets,Africa,AFK,VanEck Africa Index ETF,VanEck,24.91,1.47,-9.12,-16.8,-7.6,1.08,30.56,23.24,27793.0
 Geography – Frontier Markets,Kazakhstan,KAZ,iShares MSCI Kazakhstan ETF,iShares,,,,,,,,,
